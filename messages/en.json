@@ -1,0 +1,73 @@
+{
+  "dashboard": {
+    "title": "NotifyFlow",
+    "description": "Push Notification Sender",
+    "setup": {
+      "title": "Push Notification Setup",
+      "description": "Configure your provider and notification content",
+      "provider": "Provider",
+      "serviceAccountKey": "Service Account Key (JSON)",
+      "serviceAccountKeyHint": "Paste your Firebase serviceAccountKey.json. This is never stored.",
+      "serviceAccountValid": "Valid Service Account",
+      "serviceAccountInvalidJson": "Invalid JSON",
+      "serviceAccountInvalidType": "Field \"type\" must be \"service_account\"",
+      "serviceAccountMissingFields": "Missing required fields: {fields}",
+      "deviceToken": "Device Token",
+      "deviceTokenHint": "The target device's push token from your mobile app",
+      "deviceTokenMultiHint": "Select which tokens to send the notification to",
+      "deviceTokenPlaceholderFcm": "FCM device token",
+      "deviceTokenPlaceholderExpo": "ExponentPushToken[...]",
+      "deviceTokenInvalidExpo": "Invalid format. Expected: ExponentPushToken[...]",
+      "tokenLabelPlaceholder": "Platform",
+      "tokenLabelIos": "iOS",
+      "tokenLabelAndroid": "Android",
+      "addToken": "Add token",
+      "notificationTitle": "Title",
+      "notificationTitlePlaceholder": "New Message",
+      "notificationBody": "Body",
+      "notificationBodyPlaceholder": "You have a new notification",
+      "imageUrl": "Image URL",
+      "imageUrlPlaceholder": "https://example.com/image.jpg",
+      "imageUrlHint": "Optional. Supported on FCM (Android & iOS). Expo requires native setup.",
+      "sendButton": "Send Push Notification",
+      "sending": "Sending..."
+    },
+    "payloadResponse": {
+      "title": "Payload & Response",
+      "description": "Edit the data payload and view API responses",
+      "responseLabel": "Response"
+    },
+    "preview": {
+      "title": "Notification Preview",
+      "description": "Real-time mockup of how the notification will appear on each platform"
+    },
+    "logs": {
+      "sending": "Sending {provider} notification...",
+      "sendingTo": "Sending to {label}...",
+      "responseReceived": "✓ Response received (200 OK)",
+      "error": "✗ Error: {message}"
+    }
+  },
+  "payloadEditor": {
+    "label": "Data Payload",
+    "keyPlaceholder": "Key",
+    "valuePlaceholder": "Value (string)",
+    "valuePlaceholderJson": "Any JSON value: object, array, number...",
+    "addField": "Add field",
+    "hint": "Custom key-value data sent alongside the notification",
+    "toggleJsonOn": "Enable JSON value",
+    "toggleJsonOff": "Remove JSON value",
+    "validJson": "Valid JSON",
+    "invalidJson": "Invalid JSON",
+    "editJsonTitle": "Edit JSON value",
+    "editJsonConfirm": "Confirm",
+    "editJsonCancel": "Cancel",
+    "editJsonFormat": "Format",
+    "editJsonEmpty": "Click to edit JSON"
+  },
+  "terminal": {
+    "title": "Response",
+    "waiting": "Waiting for request...",
+    "clear": "Clear"
+  }
+}

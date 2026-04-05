@@ -1,0 +1,73 @@
+{
+  "dashboard": {
+    "title": "NotifyFlow",
+    "description": "Envio de Push Notifications",
+    "setup": {
+      "title": "Configuração de Push",
+      "description": "Configure seu provedor e o conteúdo da notificação",
+      "provider": "Provedor",
+      "serviceAccountKey": "Service Account Key (JSON)",
+      "serviceAccountKeyHint": "Cole seu serviceAccountKey.json do Firebase. Nunca é armazenado.",
+      "serviceAccountValid": "Service Account válida",
+      "serviceAccountInvalidJson": "JSON inválido",
+      "serviceAccountInvalidType": "O campo \"type\" deve ser \"service_account\"",
+      "serviceAccountMissingFields": "Campos obrigatórios ausentes: {fields}",
+      "deviceToken": "Device Token",
+      "deviceTokenHint": "O token de push do dispositivo alvo do seu app mobile",
+      "deviceTokenMultiHint": "Selecione para quais tokens enviar a notificação",
+      "deviceTokenPlaceholderFcm": "Token FCM do dispositivo",
+      "deviceTokenPlaceholderExpo": "ExponentPushToken[...]",
+      "deviceTokenInvalidExpo": "Formato inválido. Esperado: ExponentPushToken[...]",
+      "tokenLabelPlaceholder": "Plataforma",
+      "tokenLabelIos": "iOS",
+      "tokenLabelAndroid": "Android",
+      "addToken": "Adicionar token",
+      "notificationTitle": "Título",
+      "notificationTitlePlaceholder": "Nova Mensagem",
+      "notificationBody": "Corpo",
+      "notificationBodyPlaceholder": "Você tem uma nova notificação",
+      "imageUrl": "URL da Imagem",
+      "imageUrlPlaceholder": "https://exemplo.com/imagem.jpg",
+      "imageUrlHint": "Opcional. Suportado no FCM (Android e iOS). Expo requer configuração nativa.",
+      "sendButton": "Enviar Push Notification",
+      "sending": "Enviando..."
+    },
+    "payloadResponse": {
+      "title": "Payload & Resposta",
+      "description": "Edite o payload de dados e visualize as respostas da API",
+      "responseLabel": "Resposta"
+    },
+    "preview": {
+      "title": "Preview da Notificação",
+      "description": "Mockup em tempo real de como a notificação aparecerá em cada plataforma"
+    },
+    "logs": {
+      "sending": "Enviando notificação {provider}...",
+      "sendingTo": "Enviando para {label}...",
+      "responseReceived": "✓ Resposta recebida (200 OK)",
+      "error": "✗ Erro: {message}"
+    }
+  },
+  "payloadEditor": {
+    "label": "Payload de Dados",
+    "keyPlaceholder": "Chave",
+    "valuePlaceholder": "Valor (texto)",
+    "valuePlaceholderJson": "Qualquer valor JSON: objeto, array, número...",
+    "addField": "Adicionar campo",
+    "hint": "Dados personalizados enviados junto com a notificação",
+    "toggleJsonOn": "Ativar valor JSON",
+    "toggleJsonOff": "Remover valor JSON",
+    "validJson": "JSON válido",
+    "invalidJson": "JSON inválido",
+    "editJsonTitle": "Editar valor JSON",
+    "editJsonConfirm": "Confirmar",
+    "editJsonCancel": "Cancelar",
+    "editJsonFormat": "Formatar",
+    "editJsonEmpty": "Clique para editar JSON"
+  },
+  "terminal": {
+    "title": "Resposta",
+    "waiting": "Aguardando requisição...",
+    "clear": "Limpar"
+  }
+}
