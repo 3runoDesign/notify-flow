@@ -1,0 +1,222 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@theme {
+  /* Mapeando as variáveis do Shadcn/UI (Agora sem o wrapper hsl() pois usamos HEX) */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sidebar: var(--sidebar-background);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  /* Conectando as fontes otimizadas do Next.js ao Tailwind */
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+/* Variáveis convertidas para HEX */
+@layer base {
+  :root {
+    --background: #f6f6f9;
+    --foreground: #17171c;
+    --card: #ffffff;
+    --card-foreground: #17171c;
+    --popover: #ffffff;
+    --popover-foreground: #17171c;
+    --primary: #4b3dc7;
+    --primary-foreground: #ffffff;
+    --secondary: #f0f0f5;
+    --secondary-foreground: #2e2e33;
+    --muted: #ebebf0;
+    --muted-foreground: #707075;
+    --accent: #7d2efa;
+    --accent-foreground: #ffffff;
+    --destructive: #de2424;
+    --destructive-foreground: #ffffff;
+    --border: #e0e0e6;
+    --input: #e0e0e6;
+    --ring: #4b3dc7;
+
+    --radius: 0.75rem;
+
+    --code-bg: #1e1e24;
+    --code-foreground: #5ce68a;
+    --terminal-bg: #101018;
+    --terminal-foreground: #5ce68a;
+
+    --glass-bg: #ffffffb3; /* b3 = 70% opacity */
+    --glass-border: #ffffff4d; /* 4d = 30% opacity */
+
+    --sidebar-background: #fafafa;
+    --sidebar-foreground: #3f3f46;
+    --sidebar-primary: #18181b;
+    --sidebar-primary-foreground: #fafafa;
+    --sidebar-accent: #f4f4f5;
+    --sidebar-accent-foreground: #18181b;
+    --sidebar-border: #e4e4e7;
+    --sidebar-ring: #3b82f6;
+  }
+
+  .dark {
+    --background: #111118;
+    --foreground: #e8e8eb;
+    --card: #1a1a24;
+    --card-foreground: #e8e8eb;
+    --popover: #1a1a24;
+    --popover-foreground: #e8e8eb;
+    --primary: #665cd6;
+    --primary-foreground: #ffffff;
+    --secondary: #272735;
+    --secondary-foreground: #d5d5d9;
+    --muted: #282833;
+    --muted-foreground: #87878c;
+    --accent: #914dff;
+    --accent-foreground: #ffffff;
+    --destructive: #7f1d1d;
+    --destructive-foreground: #f8fafc;
+    --border: #2d2d3a;
+    --input: #2d2d3a;
+    --ring: #665cd6;
+
+    --code-bg: #15151e;
+    --terminal-bg: #0a0a0f;
+
+    --glass-bg: #1a1a2499; /* 99 = 60% opacity */
+    --glass-border: #35354b66; /* 66 = 40% opacity */
+  }
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-border, currentColor);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Classes customizadas de UI do Dashboard (agora usando HEX diretamente) */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+}
+
+.code-block {
+  background: var(--code-bg);
+  color: var(--code-foreground);
+  font-family: var(--font-mono);
+}
+
+.terminal-block {
+  background: var(--terminal-bg);
+  color: var(--terminal-foreground);
+  font-family: var(--font-mono);
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+/* Os estilos abaixo parecem ser residuais da tela padrão do Vite/React, 
+   mas converti a cor final para HEX para manter seu pedido */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888888;
+}
