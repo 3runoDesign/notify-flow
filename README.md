@@ -1,3 +1,6 @@
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/bcbd8df8-a24d-4f02-a520-702dcb04d4b2" />
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
